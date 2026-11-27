@@ -1,8 +1,8 @@
 // news-image-20261127 — entry program.
 //
 // The entry is a single hand-drawn newspaper front page for Friday
-// 27 November 2026: one day's world news (35 stories, 9 regions,
-// 16 fields) laid out as a dense 1024x1024 front page — the Kuwait
+// 27 November 2026: one day's world news (38 stories, 9 regions,
+// 17 fields) laid out as a dense 1024x1024 front page — the Kuwait
 // drone strike, the EU summit ending with no budget or Ukraine-loan
 // deal, and the Thanksgiving storm on the US East Coast lead the page.
 //
